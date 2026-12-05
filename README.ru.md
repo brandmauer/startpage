@@ -8,7 +8,7 @@
 [English](README.md) | [Русский](README.ru.md)
 
 <table>
-<tr><td align="center" valign="top"><img src="screenshots/desktop.jpg" height="520"><br><sub>Компьютер</sub></td><td align="center" valign="top"><img src="screenshots/mobile.jpg" height="520"><br><sub>Телефон</sub></td></tr>
+<tr><td align="center" valign="top"><img src="screenshots/desktop.jpg" width="550" height="340"><br><sub>Компьютер</sub></td><td align="center" valign="top"><img src="screenshots/mobile.jpg" width="177" height="340"><br><sub>Телефон</sub></td></tr>
 </table>
 
 </div>
