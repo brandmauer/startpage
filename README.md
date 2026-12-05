@@ -8,28 +8,28 @@ Runs on any PHP hosting. No database, no accounts, no ads.
 [English](README.md) | [Русский](README.ru.md)
 
 <table>
-<tr><td align="center" valign="top"><img src="screenshots/desktop.jpg" width="560"><br><sub>Desktop</sub></td><td align="center" valign="top"><img src="screenshots/mobile.jpg" width="230"><br><sub>Phone</sub></td></tr>
+<tr><td align="center" valign="top"><img src="screenshots/desktop.jpg" height="520"><br><sub>Desktop</sub></td><td align="center" valign="top"><img src="screenshots/mobile.jpg" height="520"><br><sub>Phone</sub></td></tr>
 </table>
 
 </div>
 
-Start Page is a single page you set as the home page of your browser. Everything you check every day is here: a search bar, icons of your favourite sites, fresh news from the RSS feeds you chose, the weather, currency rates and a note. The page is plain HTML, CSS and JavaScript, and a small PHP file loads feeds, weather and rates for it. You host it yourself, so your settings stay with you.
+Start Page is a single page you set as the home page of your browser. Everything you check every day is here: a search bar, icons of your favourite sites, fresh news from the RSS feeds you chose, the weather, currency rates and a note.
 
 ## What you get
 
 **Search and shortcuts**
-- Search bar with a button for each search engine; a query template uses `%s`.
-- Rows of site icons with brand colours. If all icons fit, they stand in one row; if not, labels are hidden and icons wrap into rows.
-- Several separate icon panels (for example "Mail and AI"), each with an optional title.
+- Search bar with a button for each search engine.
+- Rows of site icons with brand colours.
+- Several separate icon panels (for example "Mail and AI").
 
 **Blocks**
-- **RSS / Atom feeds** with short descriptions, dates and a refresh button.
-- **Weather** from Open-Meteo: current temperature, feels-like, humidity, wind, forecast for 1-5 days.
-- **Currency rates** from the Central Bank of Russia; you pick the codes (USD, EUR, CNY and others).
-- **Clock** with a city and time zone.
+- **RSS / Atom feeds**
+- **Weather** from Open-Meteo.
+- **Currency rates** from the Central Bank of Russia.
+- **Clock**
 - **Notes** with free text.
-- Drag blocks to reorder them; the layout adapts from a phone to a wide monitor.
-- Compact mode for news: titles only.
+- Drag blocks to reorder them.
+- Compact mode for news.
 
 **Settings**
 - One window for search engines, icons, icon panels, notes, feeds, weather and rates.
@@ -40,12 +40,12 @@ Start Page is a single page you set as the home page of your browser. Everything
 
 Requirements: Apache hosting with PHP 7.4+, cURL and `mod_rewrite`.
 
-1. Upload all files to a folder on your hosting (or its root).
+1. Upload the files from the `web` folder to your hosting.
 2. Copy `token.example.php` to `token.php` and put your own long random token there (at least 12 characters).
 3. Open the page, press the gear button, paste the same token into the sync section and press **Check**.
 4. Set the page as your browser home page.
 
-Without a token the page still works; only syncing settings to the server is off.
+Without a token the page still works, but settings are lost when you switch browsers.
 
 ## Security and privacy
 
@@ -57,7 +57,7 @@ Without a token the page still works; only syncing settings to the server is off
 
 ## Files
 
-| File | Purpose |
+| File (in the `web` folder) | Purpose |
 |---|---|
 | `index.html`, `style.css`, `app.js` | the page |
 | `config.js` | API mode (`localApi: true` means the API on the same hosting) |
